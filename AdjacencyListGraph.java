@@ -29,4 +29,7 @@ public class AdjacencyListGraph {
     public void getNeighbors(int vertex) {
         System.out.println("Neighbors of " + vertex + ": " + adjacencyList.get(vertex));
     }
+public int getDegree(int vertex) {
+    return adjacencyList.get(vertex).size();
+}
 }
